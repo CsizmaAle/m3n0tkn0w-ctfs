@@ -369,3 +369,4 @@ Final Exploit / Command Used: bake!
 ## **References**
 - exiftool (https://exiftool.org)
 - Cyberchef (https://gchq.github.io/CyberChef/)
+- WolvCTF 2026 public challenges repo (https://github.com/WolvSec/WolvCTF-2026-Challenges-Public)

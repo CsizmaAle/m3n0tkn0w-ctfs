@@ -60,3 +60,4 @@ Final Exploit / Command Used: caesar decryption in dcode
 ## **References**
 - zsteg (https://github.com/zed-0xff/zsteg)
 - Dcode (https://www.dcode.fr/en)
+- WolvCTF 2026 public challenges repo (https://github.com/WolvSec/WolvCTF-2026-Challenges-Public)

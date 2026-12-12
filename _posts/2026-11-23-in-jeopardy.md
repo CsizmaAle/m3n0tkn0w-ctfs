@@ -224,3 +224,4 @@ print(text)
 
 ## **References**
 - claude.ai (https://claude.ai)
+- WolvCTF 2026 public challenges repo (https://github.com/WolvSec/WolvCTF-2026-Challenges-Public)
