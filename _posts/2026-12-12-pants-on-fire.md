@@ -33,11 +33,9 @@ P.S. Use all lowercase for the flag, and replace spaces with dashes.
 The challenge gives one screenshot and asks for the name of a body of water, so this is a geolocation/reverse-image-search task.
 
 ### **Steps Taken**
-Google search (reverse image) on the image.  
-found an article that gave the name of the lake in Canada. (the image in the article was the same as the image provided)  
+I did a reverse image search (Google) on the image.  
+it led me to an article that gave the name of the lake in Canada (the image in the article was the same as the one provided):  
 https://www.earth.com/climate/lightning-and-heat-sparked-hundreds-of-july-fires-in-canada/
-
-wctf{lake-name}
 
 ## **Solution and Flag Retrieval**
 Final Exploit / Command Used: reverse-image-searched the screenshot, read the lake name off the matching article, and formatted it lowercase with dashes  

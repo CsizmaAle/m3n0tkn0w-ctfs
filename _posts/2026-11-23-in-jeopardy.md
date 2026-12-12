@@ -36,9 +36,9 @@ After reading the challenge description it was obvious there is something hardco
 - unarchive the .gz layer using gzip -d file
 - unarchive the .tar layer using tar -xvf file
 
-=> obtain a file in-jeopardy  
-checked the file with file and confirmed it was an executable.  
-Strings show that it is a program that requires the user to input a password. 
+=> obtained a file in-jeopardy  
+I ran `file` on it and confirmed it was an executable.  
+strings showed it was a program that asks the user to input a password. 
 ```bash
 zfwi~Fk744Hqj680i3UbwZ30KXQGU6G
 Correct! 
@@ -48,7 +48,7 @@ Incorrect. Try starting your statement with What is
 Incorrect.
 ```
 
-i decided to open ghidra and try to analyze the exe.
+I decided to open Ghidra and try to analyze the exe.
 
 I found some interesting code: 
 ```c
@@ -130,7 +130,7 @@ void print_key_message(void)
 
 ```
 
-The main function looked slightly different from what i'm used to.
+The main function looked slightly different from what I'm used to.
 ```c
 
 undefined8 main(void)
@@ -187,9 +187,9 @@ LAB_00404df0:
 
 ```
 
-The print_key_message is the function that i need to rev in order to get the flag. The data is &DAT_0055a008, so i copied it as a python list and asked claude to help figure out the code.
+The print_key_message is the function that I needed to rev in order to get the flag. The data is &DAT_0055a008, so I copied it as a python list and asked claude to help figure out the code.
 
-Apparently most of the code is actually noise, and all i need to look at are a few lines of code:
+Apparently most of the code is actually noise, and all I need to look at are a few lines of code:
 ```c
   while( true ) {
     bVar1 = __gnu_cxx::operator!=((__normal_iterator *)&local_70,(__normal_iterator *)&local_78);
@@ -201,7 +201,7 @@ Apparently most of the code is actually noise, and all i need to look at are a f
   }
 ```
 
-what it does, it subtracts 3 from each character. 
+what it does is subtract 3 from each character. 
 
 ## **Solution and Flag Retrieval**
 Final Exploit / Command Used: ./solver.py 

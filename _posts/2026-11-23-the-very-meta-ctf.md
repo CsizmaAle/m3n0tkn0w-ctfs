@@ -28,10 +28,10 @@ media_subpath: /assets/img/posts/
 
 ## **Approach and Methodology**
 ### **Initial Analysis**
-The title and description hint at metadata, so i went straight for exiftool on the provided files.
+The title and description hint at metadata, so I went straight for exiftool on the provided files.
 
 ### **Steps Taken**
-Ran gzip and tar to unarchive the two layers. And obtained a folder with multiple files. Since the title of the challenge points at metadata i decided to skip ahead there.   
+Ran gzip and tar to unarchive the two layers, and obtained a folder with multiple files. Since the title of the challenge points at metadata, I decided to skip ahead there.  
 Ran a for loop to see all the metadata at once:
 ```bash
 for f in pictures/*; do echo "\n== $f=="; exiftool "$f" ;done 
@@ -358,7 +358,7 @@ Megapixels                      : 0.160
 
 ```
 
-Here i found something interesting. There were comments spread across the files. i decided to collect them, in this specific weird order, and put them in CyberChef. Since they were all 0-9 and a-f it was most likely hex.
+Here I found something interesting. There were comments spread across the files. I decided to collect them, in this specific weird order, and put them in CyberChef. Since they were all 0-9 and a-f, it was most likely hex.
 ## **Solution and Flag Retrieval**
 Final Exploit / Command Used: bake!
 ![assembling the hex User Comments into the flag in CyberChef](Very_Meta_CTF_1.png)

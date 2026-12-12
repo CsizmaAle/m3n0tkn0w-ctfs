@@ -29,9 +29,9 @@ media_subpath: /assets/img/posts/
 ## **Approach and Methodology**
 
 ### **Steps Taken**
-I downloaded the archive and unarchived the file (2 layers). Ran gzip and tar to unarchive it. 
+I downloaded the archive and unarchived it (2 layers, gzip then tar).
 
-i also ran zsteg on it and came up with a flag but apparently it was wrong:
+I also ran zsteg on it and came up with a flag, but apparently it was wrong:
 ```bash
 zsteg poster.png 
 meta Comment        .. text: "Maize poster, 2026."
@@ -42,7 +42,7 @@ b4,b,msb,xy         .. text: ["3" repeated 164 times]
 
 ```
 
-Then i went to dcode and found out it's encrypted using rot13 or caesar.
+Then I went to dcode and found out it's encrypted using rot13 or caesar.
 ```bash
 # after rot 13
 wctf{r7t80_8n_th0_blu0} - wrong flag

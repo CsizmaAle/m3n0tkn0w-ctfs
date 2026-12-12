@@ -30,7 +30,7 @@ How does Active Noise Cancellation work? Why do the two files sound the same? Ho
 ## **Approach and Methodology**
 
 ### **Steps Taken**
-Since i was provided two audio files, i decided to open them in audacity in a single editing file.
+Since I was provided two audio files, I decided to open them in Audacity in a single editing file.
 
 I played around with different combinations of inverted and mixed tracks till one clicked:
 
@@ -38,8 +38,9 @@ I played around with different combinations of inverted and mixed tracks till on
 2. effect -> invert on wav2
 3. tracks -> mix -> mix and render to new track
 4. on the mix -> effect -> volume and compression -> normalize
-5. mix track → **Effect → Pitch and Tempo → Change Speed and Pitch** → **Speed Multiplier: 16**
-6. spectrogram settings (Max Frequency 1000 Hz, so the low-frequency flag shows up clearly)
+5. on the mix -> effect -> pitch and tempo -> change speed and pitch -> speed multiplier: 16
+6. spectrogram settings (max frequency 1000 Hz, so the low-frequency flag shows up clearly)
+
 ![Audacity spectrogram settings used to reveal the flag](Cancelled_1.png)
 
 ## **Solution and Flag Retrieval**
